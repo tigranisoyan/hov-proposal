@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Կայքի առաջարկ՝ Café Hov</title>
+<meta name="description" content="Կայքի առաջարկ սրճարանի համար։ Պաշտոնական կայք չէ։">
+<meta property="og:title" content="Կայքի առաջարկ՝ Café Hov">
+<meta property="og:description" content="Պաշտոնական կայք չէ։">
+<meta property="og:image" content="photos/room.jpg">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%23c8202c%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%20font-family%3D%27Arial%27%20text-anchor%3D%27middle%27%20fill%3D%27%23fff%27%3Eh%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wdth,wght@75..100,400..900&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; }
+html { scroll-padding-top: 1rem; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; } button, input, select { font: inherit; color: inherit; } button, summary { cursor: pointer; }
+h1, h2, h3 { text-wrap: balance; } ul, ol { list-style: none; padding: 0; }
+.acts { display: flex; flex-wrap: wrap; gap: .75rem; }
+.draft { font-size: .875rem; line-height: 1.45; padding: .6rem 0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+:root { --red: #c8202c; --ink: #17181a; --blue: #44616d; --grey: #585c60; --stripes: repeating-linear-gradient(115deg, var(--ink) 0 1.6rem, #fff 1.6rem 3.2rem); }
+body { font: 400 1.0625rem/1.55 "Noto Sans Armenian", sans-serif; color: var(--ink); background: #fff; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
+.wrap { width: min(74rem, 100% - 2.5rem); margin-inline: auto; }
+.draft { background: var(--ink); color: #fff; }
+.hero { position: relative; }
+.hero > img { height: min(46rem, 82svh); object-position: 50% 60%; }
+.counter { position: absolute; left: 0; bottom: 0; width: min(37rem, 50%); background: var(--red); color: #fff; padding: 2rem 2.5rem 2.25rem max(1.25rem, calc((100vw - 74rem) / 2)); }
+h1 { font: 800 clamp(4.5rem, 11vw, 9.5rem)/.8 "Unbounded", sans-serif; letter-spacing: -.06em; }
+h1 small { display: block; font-size: .17em; letter-spacing: 0; line-height: 1.2; margin-bottom: .6em; }
+.counter p { font-size: 1.15rem; margin: 1.5rem 0 1.25rem; max-width: 32ch; }
+.btn { display: inline-flex; align-items: center; min-height: 3.1rem; padding: .5rem 1.4rem; border-radius: .35rem; background: #fff; color: var(--ink); text-decoration: none; font-weight: 700; }
+.btn:hover { background: var(--ink); color: #fff; } .btn--line { background: none; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.btn--red { background: var(--red); color: #fff; }
+.floor { height: 4.5rem; background: var(--stripes); }
+.menu { padding: clamp(3rem, 7vw, 6rem) 0; }
+h2 { font-weight: 900; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.05; margin-bottom: 2rem; }
+.cols { columns: 3; column-gap: clamp(2rem, 5vw, 4.5rem); }
+.group { break-inside: avoid; margin-bottom: 2.25rem; }
+h3 { font-weight: 800; font-size: 1.3rem; color: var(--red); margin-bottom: .5rem; }
+.group li { display: flex; justify-content: space-between; gap: 1rem; padding: .48rem 0; border-bottom: 1px solid #d9dadb; }
+.group li span:last-child { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pics { display: grid; grid-template-columns: repeat(4, 1fr); } .pics img { height: auto; aspect-ratio: 3/4; }
+.door { background: var(--blue); color: #fff; }
+.door .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem clamp(2rem, 6vw, 5rem); align-items: center; padding: clamp(3rem, 7vw, 6rem) 0; }
+.door img { height: auto; aspect-ratio: 4/3; border-radius: .35rem; } .door h2 { margin-bottom: 1rem; }
+.door p { max-width: 40ch; margin-bottom: 1.25rem; font-size: 1.1rem; }
+.facts { border-top: 1px solid rgba(255,255,255,.45); margin-bottom: 1.75rem; } .facts li { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 0; border-bottom: 1px solid rgba(255,255,255,.45); }
+@media (max-width: 62rem) { .cols { columns: 2; } }
+@media (max-width: 52rem) {
+  .hero > img { height: 42svh; min-height: 17rem; }
+  .counter { position: static; width: auto; padding: 1.75rem 1.25rem 2rem; }
+  h1 { font-size: 6rem; }
+  .pics { grid-template-columns: 1fr 1fr; } .door .wrap { grid-template-columns: 1fr; }
+}
+@media (max-width: 36rem) { .cols { columns: 1; } }
+</style>
+</head>
+<body>
+<div class="draft"><div class="wrap"><strong>Սա կայքի առաջարկ է, ոչ թե սրճարանի պաշտոնական կայքը։</strong> Լուսանկարներն ու մենյուն Yandex Maps-ից են։</div></div>
+<main>
+  <section class="hero">
+    <img src="photos/room.jpg" alt="Սրահը՝ կարմիր բարով և սև-սպիտակ գծավոր հատակով">
+    <div class="counter">
+      <h1><small>Café</small>hov</h1>
+      <p>Փոքր սրճարան Վաղարշյան 3/2 հասցեում։ Սուրճ, մատչա և օրվա տորթ։</p>
+      <div class="acts"><a class="btn" href="#menu">Մենյու և գներ</a><a class="btn btn--line" href="#door">Ինչպես գտնել</a></div>
+    </div>
+  </section>
+  <div class="floor" aria-hidden="true"></div>
+
+  <section class="wrap menu" id="menu">
+    <h2>Մենյու</h2>
+    <div class="cols" id="cols"></div>
+  </section>
+
+  <div class="pics">
+    <img src="photos/cup.jpg" alt="Կապուչինո և շոկոլադե կոնֆետ սկուտեղի վրա" loading="lazy">
+    <img src="photos/iced.jpg" alt="Սառը լատտե նոութբուքի կողքին" loading="lazy">
+    <img src="photos/togo.jpg" alt="Hov-ի թղթե բաժակներ և մի կտոր տորթ" loading="lazy">
+    <img src="photos/table.jpg" alt="Կլոր փայտե սեղան պատուհանի մոտ" loading="lazy">
+  </div>
+
+  <section class="door" id="door">
+    <div class="wrap">
+      <div>
+        <h2>Փնտրեք կապույտ պատը</h2>
+        <p>Մուտքը ճանապարհի կողմից է, այդ պատճառով առաջին անգամ հեշտ է բաց թողնել։</p>
+        <ul class="facts">
+          <li><span>Հասցե</span><strong>Վաղարշյան 3/2</strong></li>
+          <li><span>Ամեն օր</span><strong>08:30–20:30</strong></li>
+          <li><span>Հեռախոս</span><strong><a href="tel:+37455773755">055 77 37 55</a></strong></li>
+        </ul>
+        <div class="acts"><a class="btn" href="https://yandex.com/maps/org/hov/203370016975/">Բացել քարտեզը</a><a class="btn btn--line" href="https://www.instagram.com/hov_cafe">Instagram</a></div>
+      </div>
+      <img src="photos/door.jpg" alt="Սրճարանի մուտքը՝ կապույտ պատ, սև դուռ և դրա վերևում լամպ" loading="lazy">
+    </div>
+  </section>
+</main>
+<script>
+const M = {
+  'Սուրճ': [['Էսպրեսո',1000],['Ամերիկանո',1000],['Կապուչինո',1200],['Մեծ կապուչինո',1400],['Լատտե',1400],['Լատտե անանուխով',1500],['Լատտե դդումով և համեմունքներով',1600],['Իսպանական լատտե',1600],['Լատտե մեղրով և դարչինով',1600],['Ֆլեթ ուայթ',1400],['Կարամելային մակիատո',1600],['Մոկա',1600],['Էսպրեսո տոնիկ',1500],['Բուսական կաթ','+200']],
+  'Ֆիլտր սուրճ': [['V60',1400]],
+  'Թեյ': [['Հայկական խառնուրդ',900],['Սև',1000],['Կանաչ',1000],['Ցիտրուսային',1000]],
+  'Քաղցր': [['Կրուասան',800],['Հավելում կրուասանին','+400'],['Օրվա տորթ',1400],['Շոկոլադե մաֆին',800],['Պաղպաղակ',500]],
+  'Առանց սուրճի': [['Տաք շոկոլադ',1400],['Մասալա լատտե',1600],['Մատչա լատտե',1400],['Մատչա տոնիկ',1500],['Քրքումով լատտե',1400],['Բանանով կաթ',1400]],
+  'Միլքշեյք և հյութ': [['Վանիլային միլքշեյք',1400],['Շոկոլադե միլքշեյք',1400],['Էսպրեսոյով միլքշեյք',1500],['Նարնջի հյութ',1000],['Գրեյպֆրուտի հյութ',1000]]
+};
+const price = n => String(n).replace(/\B(?=(\d{3})+$)/g, ' ') + ' ֏';
+document.getElementById('cols').innerHTML = Object.entries(M).map(([h, items]) =>
+  `<section class="group"><h3>${h}</h3><ul>${items.map(([n, p]) => `<li><span>${n}</span><span>${price(p)}</span></li>`).join('')}</ul></section>`).join('');
+</script>
+</body>
+</html>
